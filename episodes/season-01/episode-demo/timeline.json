@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/episode.schema.json",
+  "version": 1,
+  "id": "episode-demo",
+  "title": "Ensayo de actuación y cámara",
+  "format": "vertical",
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "plano-general",
+      "name": "Plano general",
+      "durationInFrames": 165,
+      "background": {"color": "#23394a", "asset": "environments/taller-demo.svg"},
+      "camera": {"from": {"x": 0, "y": 0, "zoom": 1}, "to": {"x": -2, "y": 1, "zoom": 1.08}},
+      "props": [
+        {"id": "libreta", "asset": "props/libreta-demo.svg", "pose": {"x": 25, "y": 71, "width": 22}, "plane": "foreground"}
+      ],
+      "actors": [
+        {
+          "id": "conor",
+          "rig": "conor-demo",
+          "pose": {"x": 59, "y": 78, "width": 58},
+          "frameStep": 2,
+          "acting": [
+            {"from": 30, "pose": {"x": 56, "y": 78, "width": 60}},
+            {"from": 45, "headTilt": -9, "expression": "worried", "joints": {"right-arm": 32}},
+            {"from": 100, "headTilt": -4, "joints": {"right-arm": 25}},
+            {"from": 126, "joints": {"right-arm": 0}, "pose": {"x": 54, "y": 78, "width": 62}, "headTilt": 2}
+          ],
+          "mouthCues": [
+            {"from": 52, "durationInFrames": 7, "shape": "B"},
+            {"from": 59, "durationInFrames": 7, "shape": "D"},
+            {"from": 66, "durationInFrames": 5, "shape": "F"},
+            {"from": 75, "durationInFrames": 8, "shape": "C"},
+            {"from": 83, "durationInFrames": 8, "shape": "E"},
+            {"from": 100, "durationInFrames": 10, "shape": "C"},
+            {"from": 110, "durationInFrames": 8, "shape": "D"}
+          ]
+        }
+      ],
+      "dialogue": [
+        {"actorId": "conor", "from": 52, "durationInFrames": 77, "text": "¿Y la cotización de ayer?"}
+      ]
+    },
+    {
+      "id": "plano-reaccion",
+      "name": "Plano de reacción",
+      "durationInFrames": 195,
+      "background": {"color": "#23394a", "asset": "environments/taller-demo.svg"},
+      "camera": {"from": {"x": -1, "y": 8, "zoom": 1.24}, "to": {"x": -3, "y": 10, "zoom": 1.32}},
+      "lighting": {"tint": "#f6a85d", "opacity": 0.08},
+      "actors": [
+        {
+          "id": "conor",
+          "rig": "conor-demo",
+          "pose": {"x": 51, "y": 84, "width": 68},
+          "expression": "worried",
+          "acting": [
+            {"from": 30, "headTilt": 5},
+            {"from": 62, "expression": "happy", "headTilt": -4},
+            {"from": 110, "headTilt": 0}
+          ],
+          "mouthCues": [
+            {"from": 63, "durationInFrames": 6, "shape": "D"},
+            {"from": 69, "durationInFrames": 9, "shape": "B"},
+            {"from": 84, "durationInFrames": 8, "shape": "F"},
+            {"from": 92, "durationInFrames": 5, "shape": "H"},
+            {"from": 97, "durationInFrames": 9, "shape": "D"},
+            {"from": 106, "durationInFrames": 7, "shape": "B"}
+          ]
+        }
+      ],
+      "dialogue": [
+        {"actorId": "conor", "from": 63, "durationInFrames": 87, "text": "A ver… busquemos el nombre del cliente."}
+      ]
+    }
+  ]
+}

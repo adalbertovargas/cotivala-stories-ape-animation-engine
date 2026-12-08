@@ -1,0 +1,44 @@
+{
+  "conor-demo": {
+    "name": "Conor",
+    "aspectRatio": 0.78,
+    "body": {
+      "x": 0, "y": 43, "width": 100,
+      "asset": "characters/conor-demo/body.svg"
+    },
+    "head": {
+      "x": 23, "y": 4, "width": 54, "pivotX": 50, "pivotY": 44,
+      "asset": "characters/conor-demo/head.svg"
+    },
+    "joints": {
+      "right-arm": {
+        "x": 12, "y": 51, "width": 21,
+        "pivotX": 50, "pivotY": 12,
+        "plane": "in-front-of-body",
+        "asset": "characters/conor-demo/arm.svg"
+      }
+    },
+    "eyes": {
+      "x": 36, "y": 20, "width": 28,
+      "assets": {
+        "neutral": "characters/conor-demo/eyes-neutral.svg",
+        "worried": "characters/conor-demo/eyes-worried.svg",
+        "happy": "characters/conor-demo/eyes-happy.svg"
+      }
+    },
+    "mouth": {
+      "x": 44, "y": 29, "width": 12,
+      "assets": {
+        "X": "characters/conor-demo/mouth-rest.svg",
+        "A": "characters/conor-demo/mouth-rest.svg",
+        "B": "characters/conor-demo/mouth-small.svg",
+        "C": "characters/conor-demo/mouth-open.svg",
+        "D": "characters/conor-demo/mouth-open.svg",
+        "E": "characters/conor-demo/mouth-small.svg",
+        "F": "characters/conor-demo/mouth-round.svg",
+        "G": "characters/conor-demo/mouth-rest.svg",
+        "H": "characters/conor-demo/mouth-small.svg"
+      }
+    }
+  }
+}

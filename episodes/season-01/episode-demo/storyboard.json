@@ -1,0 +1,6 @@
+{
+  "shots": [
+    {"sceneId": "plano-general", "framing": "general", "action": "Mirada hacia la libreta y pregunta"},
+    {"sceneId": "plano-reaccion", "framing": "medio corto", "action": "Pausa de reacción y respuesta"}
+  ]
+}
