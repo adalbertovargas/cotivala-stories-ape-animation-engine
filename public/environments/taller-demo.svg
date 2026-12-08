@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#23394a"/><stop offset="1" stop-color="#496471"/>
+    </linearGradient>
+    <linearGradient id="pane" x2="0" y2="1">
+      <stop stop-color="#f3bc79"/><stop offset="1" stop-color="#f7e1b4"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1080v1920H0z"/>
+  <path fill="#30424c" d="M0 1390h1080v530H0z"/>
+  <path fill="#28343e" d="M0 1370h1080v25H0z"/>
+  <path fill="#182e40" d="M129 458h438v450H129z"/>
+  <path fill="url(#pane)" d="M150 482h395v400H150z"/>
+  <path fill="#ac9b87" d="M150 744q83-87 194-19 99-81 201-29v186H150z"/>
+  <path stroke="#182e40" stroke-width="18" d="M350 484v400M150 682h395"/>
+  <path fill="#182e40" d="M690 612h300v310H690z"/>
+  <path stroke="#5c7788" stroke-width="5" fill="none" d="M709 666h258m-258 64h258m-258 64h258m-258 64h258"/>
+  <path fill="#ad8362" d="M740 699h130v94H740zm153 108h50v49h-50z"/>
+  <path fill="#4b3c36" d="M0 1252h1080v53H0zm82 53h26v204H82zm900 0h26v204h-26z"/>
+</svg>
